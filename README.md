@@ -6,14 +6,14 @@ Tracks changes to the Leaderboard table in [karpathy/nanochat](https://github.co
 
 ```bash
 pip install -r requirements.txt
-python nanochat_rss.py
+python server.py
 ```
 
 ### systemd service (Linux)
 
 ```bash
-chmod +x install_service.sh
-./install_service.sh
+chmod +x install.sh
+./install.sh
 ```
 
 **Service commands:**
@@ -23,11 +23,6 @@ systemctl --user stop nanochat-rss
 systemctl --user restart nanochat-rss
 systemctl --user status nanochat-rss
 journalctl --user -u nanochat-rss -f
-```
-
-**Uninstall:**
-```bash
-./uninstall_service.sh
 ```
 
 ## Usage
@@ -40,7 +35,7 @@ Checks for new leaderboard entries every 5 minutes.
 
 ## Configuration
 
-Edit `nanochat_rss.py`:
+Edit `server.py`:
 - `CHECK_INTERVAL`: Check frequency in seconds (default: 300)
 - `STORAGE_FILE`: State file location (default: `leaderboard_feed.json`)
 
