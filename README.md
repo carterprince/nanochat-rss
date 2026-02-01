@@ -5,8 +5,14 @@ Tracks changes to the Leaderboard table in [karpathy/nanochat](https://github.co
 ## Setup
 
 ```bash
-pip install -r requirements.txt
-python server.py
+uv venv
+uv pip install -r requirements.txt
+```
+
+### Run
+
+```bash
+uv run server.py
 ```
 
 ### systemd service (Linux)
