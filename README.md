@@ -22,15 +22,6 @@ chmod +x install.sh
 ./install.sh
 ```
 
-**Service commands:**
-```bash
-systemctl --user start nanochat-rss
-systemctl --user stop nanochat-rss
-systemctl --user restart nanochat-rss
-systemctl --user status nanochat-rss
-journalctl --user -u nanochat-rss -f
-```
-
 ## Usage
 
 - RSS Feed: http://localhost:5000/feed.xml
